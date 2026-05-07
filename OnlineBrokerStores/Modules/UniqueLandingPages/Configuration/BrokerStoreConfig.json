@@ -1,0 +1,34 @@
+{
+    "type": "object",
+    "subtab": {
+        "id": "brokersConfig",
+        "group": "extensions",
+        "title": "BrokerStore Configuration"
+    },
+    "properties": {
+        "brokersConfig.brokerList": {
+            "group": "extensions",
+            "subtab": "brokersConfig",
+            "type": "array",
+            "title": "Broker Mapping Table",
+            "description": "Add rows to map Broker Names to their specific NetSuite Internal IDs.",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "brokerName": {
+                        "type": "string",
+                        "title": "Broker Name (Key)",
+                        "description": "e.g., indipop, reefHealth, reign, or bob",
+                        "mandatory": true
+                    },
+                    "brokerID": {
+                        "type": "string",
+                        "title": "Internal ID (Value)",
+                        "description": "The NetSuite Internal ID for this broker",
+                        "mandatory": true
+                    }
+                }
+            }
+        }
+    }
+}
